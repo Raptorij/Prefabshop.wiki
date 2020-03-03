@@ -1,8 +1,11 @@
 <ul>
-  <li>Top level page
+  <li>Prefabshop Home
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Installation</li>
+      <li>[Tools](https://github.com/Raptorij/Prefabshop/wiki/Tools)</li>
+      <li>[Parameters](https://github.com/Raptorij/Prefabshop/wiki/Parameters)</li>
+      <li>Settings</li>
+      <li>Other</li>
     </ul>
   </li>
 </ul>
