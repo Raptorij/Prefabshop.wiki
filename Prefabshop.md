@@ -1,1 +1,0 @@
-Prefabshop is an customizable tool which allows you to place and manipulate Prefabs in the scene.
